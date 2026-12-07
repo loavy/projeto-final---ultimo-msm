@@ -40,8 +40,9 @@ Usuários com perfil "professor" também podem criar, editar e excluir questões
 URL base:
 https://apihub-roan.vercel.app
 
-O arquivo App.js monta as chamadas HTTP combinando a URL configurada em
-EXPO_PUBLIC_API_URL com os caminhos das rotas.
+As chamadas HTTP ficam em src/services, combinando a URL configurada em
+EXPO_PUBLIC_API_URL com os caminhos das rotas. A tela de questoes consome esses
+servicos sem montar as requisicoes diretamente.
 
 POST /api/auth/login
 Realiza o login.
@@ -137,7 +138,19 @@ proteção no servidor.
 8. PRINCIPAIS ARQUIVOS
 
 App.js
-Contém as telas, os estados, as chamadas HTTP, a sessão local e os estilos.
+Controla a restauracao da sessao e seleciona a tela de login ou de questoes.
+
+src/screens
+Contem as telas de login e de consulta/gerenciamento de questoes.
+
+src/components
+Contem componentes reutilizaveis, como botoes, campos, filtros e cartoes.
+
+src/services
+Contem as chamadas HTTP da API, operacoes de autenticacao e persistencia da sessao.
+
+src/styles
+Contem o tema e as cores compartilhadas pela interface.
 
 .env
 Contém a URL real da API no ambiente local.

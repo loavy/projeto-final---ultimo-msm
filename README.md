@@ -103,7 +103,12 @@ npm run ios
 ## Estrutura principal
 
 ```text
-App.js                     Interface, estado, API e estilos
+App.js                     Restauracao da sessao e selecao da tela
+src/
+  components/              Componentes reutilizaveis de interface
+  screens/                 Telas de login e questoes
+  services/                Comunicacao com a API e sessao local
+  styles/                  Tema e cores compartilhados
 .env                       URL local da API
 .env.example               Modelo da configuracao
 app.json                   Configuracao Expo
