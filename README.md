@@ -9,7 +9,7 @@ Aplicativo mobile e web desenvolvido com React Native e Expo. O projeto permite 
 - Expo 54
 - Expo Secure Store
 - React Native Web
-- TypeScript
+- JavaScript
 - API REST publicada na Vercel
 
 ## Funcionalidades
